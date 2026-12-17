@@ -2,7 +2,7 @@
 
 An end-to-end Retrieval-Augmented Generation (RAG) assistant grounded in official LangChain, LangGraph, and Deep Agents documentation, built with **LangChain (`create_agent`)**, **ChromaDB**, **Google Gemini**, **Streamlit**, and **LangSmith** observability.
 
-> **Live Demo:** `<ADD_YOUR_STREAMLIT_APP_URL>`  
+> **Live Demo:** https://langchain-docs-rag-npfctab8uhqzp7zay43gw9.streamlit.app/  
 > **Public LangSmith Trace:** https://smith.langchain.com/public/fa150827-ba58-48fb-b234-fb3b5bb7a2ed/r/01a28167-7775-778e-845f-6441390b64c5?start_time=2026-12-17T00%3A29%3A31.382018Z
 
 ---
