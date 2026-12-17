@@ -1,0 +1,24 @@
+# Environment variables & secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Python & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+build/
+dist/
+wheels/
+*.egg-info/
+
+# Local LangGraph dev state
+.langgraph_api/
+
+# OS files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,7 @@
+{
+  "dependencies": ["."],
+  "graphs": {
+    "agent": "./src/langchain_docs_rag/agent.py:create_rag_agent"
+  },
+  "env": ".env"
+}
